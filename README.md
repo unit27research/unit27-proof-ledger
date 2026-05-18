@@ -9,8 +9,9 @@ U27-S06
 PROOF LEDGER
 
 CLASS: SYSTEM
+OPERATING_POSITION: 05/07
 FUNCTION: Evidence Recording + Proof Artifact Generation
-REF_ID: PROOF-LEDGER-01
+REF_ID: U27-S06-PROOF-LEDGER
 ```
 
 ## Release Status
