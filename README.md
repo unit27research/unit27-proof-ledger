@@ -39,9 +39,11 @@ Result: Proof Ledger records the command, exit status, evidence file, and review
 
 ## 60-Second Start
 
-From this repo:
+The current public release is GitHub-first. Run it from a local checkout:
 
 ```bash
+git clone https://github.com/unit27research/unit27-proof-ledger
+cd unit27-proof-ledger
 pip install -e .
 proof-ledger demo
 cat proof-ledger-demo/u27/PROOF_PACKET.md
@@ -88,7 +90,7 @@ For local development:
 pip install -e .
 ```
 
-After this repo is public:
+Install directly from GitHub:
 
 ```bash
 pipx install git+https://github.com/unit27research/unit27-proof-ledger
