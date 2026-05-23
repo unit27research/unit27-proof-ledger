@@ -1,4 +1,4 @@
-$ /Users/joshuabloodworth/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -m pip wheel . --no-deps --no-build-isolation -w /tmp/proof-ledger-branding-wheel
+$ python3 -m pip wheel . --no-deps --no-build-isolation -w /tmp/proof-ledger-branding-wheel
 exit_code: 0
 
 ## stdout
@@ -13,4 +13,4 @@ Building wheels for collected packages: unit27-proof-ledger
 Successfully built unit27-proof-ledger
 
 ## stderr
-WARNING: The directory '/Users/joshuabloodworth/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+WARNING: The directory '<local pip cache>' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.

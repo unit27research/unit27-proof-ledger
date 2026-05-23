@@ -17,12 +17,12 @@ Generated: 2026-04-30T23:42:00+00:00
 
 - Proof Ledger packages as an installable Python project.
   - Case: `wheel-build`
-  - Command: `/Users/joshuabloodworth/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -m pip wheel . --no-deps --no-build-isolation -w /tmp/proof-ledger-branding-wheel`
+  - Command: `python3 -m pip wheel . --no-deps --no-build-isolation -w /tmp/proof-ledger-branding-wheel`
   - Evidence: `u27/evidence/run-0003.txt`
 
 - Proof Ledger's built wheel contains the CLI modules and proof-ledger console entry point.
   - Case: `wheel-contents`
-  - Command: `/Users/joshuabloodworth/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 scripts/verify_wheel.py /tmp/proof-ledger-branding-wheel/unit27_proof_ledger-0.1.0-py3-none-any.whl`
+  - Command: `python3 scripts/verify_wheel.py /tmp/proof-ledger-branding-wheel/unit27_proof_ledger-0.1.0-py3-none-any.whl`
   - Evidence: `u27/evidence/run-0004.txt`
 
 ## Open Failures
